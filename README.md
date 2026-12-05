@@ -17,7 +17,7 @@ Ce qui est important pour ce public : Puzzle narratif et d'énigmes temporelles
 
 | Jeu comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |---|---|---|---|
-| TitanFall 2 (Cause and effect)| ... | ... | ... |
+| TitanFall 2 (Cause and effect)| Le style esthétique | Le point de vue du joueur (First Person) | Le style dcx e jeu, il n'y aura pas d'ennemis  |
 | ... | ... | ... | ... |
 
 ## 2. Le concept
