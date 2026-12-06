@@ -17,36 +17,36 @@ Ce qui est important pour ce public : Puzzle narratif et d'énigmes temporelles
 
 | Jeu comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |---|---|---|---|
-| TitanFall 2 (Cause and effect)| Le style esthétique | Le point de vue du joueur (First Person) | Le style dcx e jeu, il n'y aura pas d'ennemis  |
-| ... | ... | ... | ... |
+| TitanFall 2 (Cause and effect)| Le style esthétique | Le point de vue du joueur (First Person) | Le style de jeu, il n'y aura pas d'ennemis  |
+| Portal | L'importance d'une machine | L'utilisation de la machine | Il n'y a pas de téléportation dans un endroit physique, mais dans le temps et les époques |
 
 ## 2. Le concept
 
-- Catégorie et genre : ...
-- Plateforme(s) : ...
-- Le concept en une phrase (un personnage, un objectif, un obstacle) : ...
-- Durée d'une partie et rejouabilité (pourquoi recommencer ?) : ...
+- Catégorie et genre : Réflexion, Science-fiction/Puzzle
+- Plateforme(s) : PC/PS5/XBOX/Switch
+- Le concept en une phrase (un personnage, un objectif, un obstacle) : Tu es un astronaute qui, lors de son séjour en Espace, a créé une machine ayant la capacité de ce téleporter dans le passé, le présent et le futur. Toutefois, lorsque tu reviens sur Terre, il n'y a plus personne... Avec ta nouvelle machine, tu dois découvrir comment l'humanité a disparu et essayer de trouver une solution...
+- Durée d'une partie et rejouabilité (pourquoi recommencer ?) : Environs 20 heures. Trouver plus de "lore" durant le jeux
 
 ### Les éléments importants appliqués au projet
 
 <!-- Au minimum 4 éléments présentés : au moins fun, flow, mécaniques ou boucle/phases de jeu, agentivité ou narration -->
 
-- **Le fun** (source de plaisir pour ce type de joueur, sans utiliser le mot fun) : ...
-- **Le flow** (comment le défi s'équilibre avec les capacités du joueur) : ...
+- **Le fun** (source de plaisir pour ce type de joueur, sans utiliser le mot fun) : Exploration, storytelling
+- **Le flow** (comment le défi s'équilibre avec les capacités du joueur) : Plus que le jeu progresse, plus que les puzzles sont compliqués.
 - **Les mécaniques** :
-    - Objectif, condition de victoire, condition de défaite : ...
-    - Mécanique cœur : ...
-    - Mécanique secondaire : ...
+    - Objectif, condition de victoire, condition de défaite : Compléter les puzzles, Trouver la solution, si tu ne trouves pas la solution, tu ne progresses pas
+    - Mécanique cœur : Mouvement + Saut, téléportation à l'aide de la machine, interaction avec les objets
+    - Mécanique secondaire : Documentation de documents trouvés lors du gameplay.
 - **La boucle et les phases de jeu** :
-    - Boucle (action → rétroaction → récompense) : ...
+    - Boucle (action → rétroaction → récompense) : 
     - Phase 1 : ... (transition : ...)
     - Phase 2 : ... (transition : ...)
 - **L'agentivité** (quels choix significatifs a le joueur ?) : ...
-- **La narration** (personnage, désir, besoin, lien avec la mécanique cœur) : ...
+- **La narration** (personnage, désir, besoin, lien avec la mécanique cœur) : Un personnage aimable mais seul, avec le désir de sauver le monde d'une catastrophe inconnu que le joueur a aucune idée de... Le besoin est de trouver la raison et de réparer la disparition de l'humanité à l'aide de la machine.
 
 ### En quoi le concept répond aux attentes du public
 
-...
+Le concept répond aux joueurs qui aime se sentir intelligent, mais aussi pour ceux qui aime l'observation aux petits détails et l'exploration sans stress
 
 ## 3. La direction artistique (moodboard)
 
