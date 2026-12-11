@@ -24,7 +24,7 @@ Ce qui est important pour ce public : Puzzle narratif et d'énigmes temporelles
 
 - Catégorie et genre : Réflexion, Science-fiction/Puzzle
 - Plateforme(s) : PC/PS5/XBOX/Switch
-- Le concept en une phrase (un personnage, un objectif, un obstacle) : Tu es un astronaute qui, lors de son séjour en Espace, a créé une machine ayant la capacité de ce téleporter dans le passé, le présent et le futur. Toutefois, lorsque tu reviens sur Terre, il n'y a plus personne... Avec ta nouvelle machine, tu dois découvrir comment l'humanité a disparu et essayer de trouver une solution...
+- Le concept en une phrase (un personnage, un objectif, un obstacle) : Tu es une astronaute qui, lors de son séjour en Espace, a créé une machine ayant la capacité de ce téleporter dans le passé, le présent et le futur. Toutefois, lorsque tu reviens sur Terre, il n'y a plus personne, seulement des robots IA... Avec ta nouvelle machine, tu dois découvrir comment l'humanité a disparu et essayer de trouver une solution sans te faire attraper...
 - Durée d'une partie et rejouabilité (pourquoi recommencer ?) : Environs 20 heures. Trouver plus de "lore" durant le jeux
 
 ### Les éléments importants appliqués au projet
@@ -50,7 +50,8 @@ Le concept répond aux joueurs qui aime se sentir intelligent, mais aussi pour c
 
 ## 3. La direction artistique (moodboard)
 
-Insérez l'image ici
+<img width="1920" height="1080" alt="Moodboard" src="https://github.com/user-attachments/assets/4bfb991c-0948-4440-ba6f-bb61bd31162b" />
+
 
 - Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : 3D, Style réalistique. Car ça se passe sur la Terre et un des aspects principaux du jeu est son visuel
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) :
@@ -69,7 +70,10 @@ Insérez l'image ici
 
 - Croquis de l'interface (écran principal, HUD, menu) : 
 
-Insérez l'image ici
+<img width="1920" height="1080" alt="Croquis-Menu" src="https://github.com/user-attachments/assets/3385905d-f27d-4f01-8201-a8e313343a87" />
+
+
+
 
 - Diagramme des mécaniques ou phases de jeu (phases, conditions de transition, victoire et défaite) :
 
