@@ -1,4 +1,4 @@
-# Titre du jeu
+# Servica
 
 Phrase choc : ...
 
@@ -52,16 +52,22 @@ Le concept répond aux joueurs qui aime se sentir intelligent, mais aussi pour c
 
 Insérez l'image ici
 
-- Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : ...
-- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...
-    - Quel est le lien avec le projet? ...
-- Typographies (au moins 2 graisses, pour le titre et l'interface) : ...
-    - Quel est le lien avec le projet? ...
-- Ambiance sonore et musique : ...
+- Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : 3D, Style réalistique. Car ça se passe sur la Terre et un des aspects principaux du jeu est son visuel
+- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) :
+      - 1800's : Ambience chaud
+      - 2020's : Ambience neutre
+      - Maintenant (2143) : Ambience de forêt tropical
+    - Quel est le lien avec le projet? On ressens plus de confort avec les couleurs chaudes, c'est pourquoi au passé c'est plus chaud, mais plus que les époques avancent, plus que l'ambience devient froid
+- Typographies (au moins 2 graisses, pour le titre et l'interface) : Space Grotesk (sur Google fonts) & IBM Plex Sans (sur Google Fonts)
+    - Quel est le lien avec le projet? Géométrie futuristique et caractère claire
+- Ambiance sonore et musique :
+      - 1800's : Style RDR2
+      - 2020's : Son de ville, musique moderne, personnes
+      - 2100's : Forêt, animaux, paisible 
 
 ## 4. La maquette
 
-- Croquis de l'interface (écran principal, HUD, menu) :
+- Croquis de l'interface (écran principal, HUD, menu) : 
 
 Insérez l'image ici
 
