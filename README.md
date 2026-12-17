@@ -1,6 +1,6 @@
 # Servica
 
-Phrase choc : ...
+Phrase choc : Trois époques. Une humanité disparue. Un seul espoir de réécrire l'avenir.
 
 - Type de projet : jeu vidéo
 - Auteur : Émie Morin
@@ -86,53 +86,55 @@ Insérez l'image ici
 - Tâche : Document de conception 
 - Tâche : Direction artistique
 - Tâche : Création d'un prototype jouable et planification
-- Intervenants : Game designers, programmeurs/développeurs
-- Livrable de fin de phase : ...
+- Intervenants : Directeur créatif, Game designer, Scénariste, Directeur artistique, Producteur 
+
+Programmeur principal
+- Livrable de fin de phase : Prototype jouable, mais avec des bugs
 
 ### Production
 
-- Tâche : Programmation des mécaniques 
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : Programmation des mécaniques (Déplacements, téléportation temporelle, inventaire)
+- Tâche : Création des personnages, décors et sons (Le personnage principal, les ennemis, les villes)
+- Tâche :  Conception de niveaux (les puzzles)
+- Intervenants : Programmeurs, Artistes 2D et 3D, Animateurs, Level designers, Concepteurs sonores, Compositeur, Producteur 
+- Livrable de fin de phase : Jeu jouable et testable, avec des meilleurs graphiques
 
 ### Postproduction
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : Tests (assurance qualité) et correction des bogues ()
+- Tâche : Optimisation et équilibrage
+- Tâche : Certification et lancement
+- Intervenants : Testeurs d'assurances et de qualités, Programmeurs, Game designers, Localisateurs et traducteurs, Responsable marketing, Producteur
+- Livrable de fin de phase : Jeu presque fini et polished
 
 ### Opération
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable (ou mesure de succès) : ...
+- Tâche : Correctifs et mises à jour
+- Tâche : Contenu additionnel (Outfits, skins)
+- Tâche : Gestion de la communauté
+- Intervenants : Équipe de soutien technique, Programmeurs, Community manager, Responsable marketing, Équipe de gestion, Testeurs QA
+- Livrable (ou mesure de succès) : Jeu sortie, avec quelques mises à jours pour réparer les bugs
 
 ### Les risques
 
-- Risque 1 : ... (solution : ...)
-- Risque 2 : ... (solution : ...)
+- Risque 1 : Interactions trop nombreuses (solution : Limiter les objets modifiables et utiliser des états prédéfinis)
+- Risque 2 : Énigmes trop difficiles (solution : Effectuer des tests fréquents et proposer un système d'indices progressifs)
 
 ## 6. Le plan de financement
 
 | Palier | Récompense |
 |---|---|
-| 1 | ... |
-| 2 | ... |
-| 3 | ... |
+| 1 (5$) | Remerciements et nouvelles |
+| 2 (50$) | Récompenses précédentes, artbook numérique et nom dans les crédits |
+| 3 (100$ & +) | Rencontre virtuelle avec l'équipe et mention spéciale dans les crédits |
 
-- Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
+- Promotion de la campagne (1 stratégie) : Publier des shorts/vidéos sur les réseaux sociaux pour "teaser" le jeu/montrer le fonctionnement (pourquoi elle rejoint le public cible : La majorité du public cible sont des adolescents/jeunes adultes, et ils sont aussi majoritairement sur les réseaux sociaux)
 
 ## 7. La conclusion
 
-- Ce qui rend le projet innovant : ...
-- Ce qui le distingue de la concurrence : ...
-- Pourquoi il pourrait attirer des contributeurs : ...
+- Ce qui rend le projet innovant : L'utilisation de trois versions temporelles d'un même environnement comme éléments de jeu.
+- Ce qui le distingue de la concurrence : 3 époques jouables, conséquences visibles, possiblement des choix moraux, 
+- Pourquoi il pourrait attirer des contributeurs : Résoudre la disparition de l'humanité en voyageant entre trois époques. Cette prémisse est forte pour une bande-annonce, une campagne de financement et une démonstration jouable.
 
 ## 8. Sources et crédits
 
