@@ -77,7 +77,9 @@ Le concept répond aux joueurs qui aime se sentir intelligent, mais aussi pour c
 
 - Diagramme des mécaniques ou phases de jeu (phases, conditions de transition, victoire et défaite) :
 
-Insérez l'image ici
+
+<img width="1434" height="954" alt="mecaniques_jeu_servica" src="https://github.com/user-attachments/assets/a572d9eb-41da-4da5-a04b-a01a88f1f895" />
+
 
 ## 5. Le plan de développement
 
@@ -138,6 +140,5 @@ Programmeur principal
 
 ## 8. Sources et crédits
 
-- « Titre de l'image », par ..., [Source](lien), [Licence](lien)
-- « Titre du son », par ..., [Source](lien), [Licence](lien)
-- Contenu généré par IA : outil et version, requête utilisée : ...
+- Contenu généré par IA : outil et version, requête utilisée : Gemini, Nano Banana 3, transformée la fille en 3 époques différentes
+- Lien GITHUB : https://morin-emie.github.io/ProjetSynthese/ 
